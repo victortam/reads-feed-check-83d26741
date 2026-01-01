@@ -2,4 +2,12 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
 <title>Synthetic Pages Check</title><description>Synthetic publication check</description>
 <link>https://victortam.github.io/reads-feed-check-83d26741/feed.xml</link><language>en</language><itunes:block>yes</itunes:block>
+  <lastBuildDate>Thu, 01 Jan 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Playback</title>
+    <guid isPermaLink="false">reads-to-podcast:00000000-0000-4000-8000-000000000021</guid>
+    <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+    <description>Three short beeps at approximately 1, 6 and 11 seconds.</description>
+    <enclosure url="https://reads-check-a5d32e26a7.pages.dev/playback-00000000-0000-4000-8000-000000000021.mp3" length="241161" type="audio/mpeg" />
+  </item>
 </channel></rss>
